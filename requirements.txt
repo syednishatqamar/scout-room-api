@@ -1,0 +1,7 @@
+# exact versions from your Colab (written by the export cell)
+-r versions.txt
+fastapi
+uvicorn
+joblib
+pycountry
+requests
